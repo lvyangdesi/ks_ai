@@ -1,0 +1,11 @@
+﻿互联网英文名称为 Internet，是全球互联的计算机网络集合。
+
+HTTP 是超文本传输协议（HyperText Transfer Protocol），用于网页数据传输，默认端口 80。
+
+HTTPS 是加密版的 HTTP，基于 SSL/TLS 协议保障数据安全，默认端口 443。
+
+浏览器的主要作用是解析并展示网页代码，访问互联网资源。
+
+文件夹主要用于分类存储电脑中的文件，方便管理和查找。
+
+常见的操作系统有 Windows、macOS、Linux、Android、iOS。
